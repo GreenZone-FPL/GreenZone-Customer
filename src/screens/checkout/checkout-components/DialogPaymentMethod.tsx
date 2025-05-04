@@ -17,12 +17,12 @@ export const onlineMethods: PaymentMethodItem[] = [
     value: 'payos',
     paymentMethod: PaymentMethod.ONLINE.value,
   },
-  {
-    label: 'Thẻ Visa, ngân hàng',
-    image: require('../../../assets/images/logo_card.png'),
-    value: 'card',
-    paymentMethod: PaymentMethod.ONLINE.value,
-  },
+  // {
+  //   label: 'Thẻ Visa, ngân hàng',
+  //   image: require('../../../assets/images/logo_card.png'),
+  //   value: 'card',
+  //   paymentMethod: PaymentMethod.ONLINE.value,
+  // },
 ];
 
 // Định nghĩa các phương thức thanh toán
@@ -39,12 +39,12 @@ export const paymentMethods: PaymentMethodItem[] = [
     value: 'payos',
     paymentMethod: PaymentMethod.ONLINE.value,
   },
-  {
-    label: 'Thẻ Visa, ngân hàng',
-    image: require('../../../assets/images/logo_card.png'),
-    value: 'card',
-    paymentMethod: PaymentMethod.ONLINE.value,
-  },
+  // {
+  //   label: 'Thẻ Visa, ngân hàng',
+  //   image: require('../../../assets/images/logo_card.png'),
+  //   value: 'card',
+  //   paymentMethod: PaymentMethod.ONLINE.value,
+  // },
 ];
 
 interface DialogPaymentMethodProps {
